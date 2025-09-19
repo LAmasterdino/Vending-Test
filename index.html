@@ -1,8 +1,178 @@
-<html>
+<html lang="de">
+
 <head>
-  <title>Meine Webseite</title>
+
+  <meta charset="UTF-8" />
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>Moderne Webseite</title>
+
+  <style>
+
+    body {
+
+      margin: 0;
+
+      font-family: 'Segoe UI', sans-serif;
+
+      background: linear-gradient(to right, #f0f0f0, #e0e0e0);
+
+      display: flex;
+
+      flex-direction: column;
+
+      min-height: 100vh;
+
+    }
+
+    header {
+
+      background-color: #222;
+
+      color: white;
+
+      padding: 20px;
+
+      text-align: center;
+
+    }
+
+    main {
+
+      flex: 1;
+
+      display: flex;
+
+      justify-content: center;
+
+      align-items: center;
+
+      padding: 40px;
+
+    }
+
+    .content-box {
+
+      background-color: white;
+
+      padding: 30px;
+
+      border-radius: 10px;
+
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+
+      width: 100%;
+
+      max-width: 800px;
+
+    }
+
+    footer {
+
+      background-color: #222;
+
+      color: white;
+
+      text-align: center;
+
+      padding: 15px;
+
+    }
+
+  </style>
+
 </head>
+
 <body>
-  <h1>Willkommen auf meiner GitHub-Webseite!</h1>
+
+  <header>
+
+    <h1>Coin-O-mat</h1>
+
+  </header>
+
+  <main>
+
+    <div class="content-box"><!-- Hier kommt dein eigener HTML-Code rein -->
+<html>
+
+<head>
+
+  <meta charset="UTF-8">
+
+  <title>Passwortprüfung</title>
+
+  <style>
+
+    body { font-family: Arial; margin: 30px; }
+
+    #result { margin-top: 10px; font-weight: bold; }
+
+  </style>
+
+</head>
+
+<body>
+
+<h2>Bitte Passwort eingeben:</h2>
+
+<input type="password" id="passwordInput" placeholder="Passwort eingeben">
+
+<button onclick="checkPassword()">Einloggen</button>
+
+<div id="result"></div>
+
+<script>
+
+  // Liste der gültigen Passwörter
+
+  const validPasswords = ["1234", "test", "zugang789"];
+
+  function checkPassword() {
+
+    const input = document.getElementById("passwordInput").value;
+
+    const result = document.getElementById("result");
+
+    if (validPasswords.includes(input)) {
+
+      result.textContent = "✔ Zugriff erlaubt!";
+
+      result.style.color = "green";
+
+      
+
+      // Pop-up mit Zahlenfolge
+
+      alert("Zahlung erfolgreich! Bitte geben Sie folgendem Zugangscode auf dem Terminal ein: links-rechts-links-rechts-links");
+
+    } else {
+
+      result.textContent = "❌ Passwort falsch!";
+
+      result.style.color = "red";
+
+    }
+
+  }
+
+</script>
+
 </body>
+
+</html>
+
+    </div>
+
+  </main>
+
+  <footer>
+
+    &copy; 2025 Coin-O-Mat
+
+  </footer>
+
+</body>
+
 </html>
